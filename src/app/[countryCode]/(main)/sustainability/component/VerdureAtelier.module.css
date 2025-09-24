@@ -1,0 +1,391 @@
+/* Base Layout */
+.container {
+  padding: 30px 60px;
+  margin-top: 20px;
+}
+
+.membership_works_section {
+  margin: 0 auto;
+  padding: 80px 0px;
+}
+
+/* Typography */
+.addedMargin h2 {
+  margin-bottom: 32px;
+  font-size: 56px;
+  line-height: 1.2;
+}
+
+.addedMargin p {
+  margin-bottom: 38px;
+  font-size: 20px;
+  line-height: 1.6;
+}
+
+.heading {
+  font-family: "Canela Trial", serif;
+  font-weight: 300;
+  font-size: 62px;
+  line-height: 150%;
+  text-transform: capitalize;
+}
+
+.subHeading {
+  font-family: "Canela Trial", serif;
+  font-weight: 300;
+  font-size: 32px;
+  line-height: 100%;
+  text-transform: capitalize;
+  margin-bottom: 20px;
+}
+
+.ledgerText {
+  font-family: "Neue Haas Grotesk Display Pro", sans-serif;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 8%;
+}
+
+.bottomText h2 {
+  font-family: "Canela Trial", serif;
+  font-weight: 300;
+  font-size: 62px;
+  line-height: 100%;
+  text-align: center;
+  text-transform: capitalize;
+}
+
+.bottomText p {
+  width: 55%;
+  font-family: "Neue Haas Grotesk Display Pro", sans-serif;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 150%;
+  letter-spacing: 0.5px;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+/* Images */
+.banner-desk {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.banner-mob {
+  display: none;
+  width: 100%;
+  height: auto;
+}
+
+.imageWrapper {
+  width: 65%;
+  height: 900px;
+  overflow: hidden;
+}
+.textWrapper {
+  width: 35%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  justify-content: space-evenly !important;
+  height: 900px;
+}
+.bannerSection {
+  width: 100%;
+  height: 900px;
+  overflow: hidden;
+}
+
+.imageWrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+}
+.bannerSection img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Sections */
+.topSection {
+  display: flex;
+  align-items: flex-start;
+  gap: 130px;
+  margin-bottom: 80px;
+}
+
+.textWrapper {
+  width: 35%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  justify-content: center;
+  height: 900px;
+}
+
+.ledger {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+  width: 80%;
+  margin-bottom: 10px;
+}
+
+.ledger div {
+  flex: 1;
+  min-width: 140px;
+  /* text-align: center; */
+}
+
+.bottomSection {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.bannerSection video{
+  width: 100%;
+height: 100%;
+object-fit: cover;
+}
+
+.bottomText {
+  padding: 40px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Responsive Media Queries */
+@media (max-width: 1600px) {
+  .addedMargin h2 {
+    font-size: 50px;
+  }
+  .addedMargin p {
+    font-size: 18px;
+  }
+  .heading {
+    font-size: 56px;
+  }
+}
+
+@media (max-width: 1440px) {
+  .addedMargin h2 {
+    font-size: 46px;
+  }
+  .addedMargin p {
+    font-size: 17px;
+  }
+  .heading {
+    font-size: 52px;
+  }
+}
+
+@media (max-width: 1322px) {
+  .ledgerText {
+    text-align: center;
+  }
+}
+
+@media (max-width: 1280px) {
+  .membership_works_section {
+    padding: 60px 0px;
+  }
+  .addedMargin h2 {
+    font-size: 42px;
+  }
+  .heading {
+    font-size: 48px;
+  }
+  .imageWrapper {
+    height: 800px;
+  }
+  .imageWrapper img {
+    object-fit: cover;
+    object-position: center top;
+  }
+  .textWrapper {
+    height: 800px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .container {
+    padding: 0 30px;
+  }
+  .addedMargin h2 {
+    font-size: 38px;
+  }
+  .addedMargin p {
+    font-size: 16px;
+  }
+  .topSection {
+    flex-direction: column;
+    gap: 60px;
+  }
+  .imageWrapper,
+  .textWrapper {
+    width: 100%;
+    height: auto;
+  }
+  .heading {
+    font-size: 40px;
+  }
+  .subHeading {
+    font-size: 28px;
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 0 20px;
+  }
+   .membership_works_section {
+    padding: 0px 0px;
+  }
+  .addedMargin h2 {
+    font-size: 34px;
+  }
+  .addedMargin p {
+    font-size: 15px;
+  }
+  .topSection {
+    gap: 40px;
+    margin-bottom: 50px;
+  }
+  .banner-desk {
+    display: none;
+  }
+  .banner-mob {
+    display: block;
+  }
+  .imageWrapper,
+  .bannerSection {
+    height: 500px;
+  }
+  .imageWrapper img {
+    object-fit: cover;
+    object-position: center top;
+  }
+  .textWrapper {
+    gap: 10px;
+  }
+  .heading,
+  .subHeading {
+    font-size: 24px;
+    text-align: center;
+  }
+  .ledgerText {
+    font-size: 16px;
+    text-align: center;
+  }
+  .ledger {
+    gap: 30px;
+    width: 100%;
+    text-align: center;
+  }
+  .bottomText h2 {
+    font-size: 46px;
+  }
+  .bottomText p {
+    width: 80%;
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 576px) {
+  .container {
+    padding: 0 10px;
+  }
+  .membership_works_section {
+    padding: 0px 0px;
+  }
+  .addedMargin h2{
+    text-align: center;
+  }
+   .addedMargin p{
+    text-align: center;
+  }
+  .topSection {
+    gap: 30px;
+  }
+  .imageWrapper,
+  .bannerSection {
+    height: 350px;
+  }
+  .imageWrapper img {
+    object-fit: cover;
+    object-position: center top;
+  }
+  .ledgerText {
+    font-size: 14px;
+  }
+  .subHeading {
+    font-size: 20px;
+  }
+  .addedMargin h2 {
+    font-size: 30px;
+  }
+  .addedMargin p {
+    font-size: 14px;
+    margin-bottom: 30px;
+  }
+  .bottomText h2 {
+    font-size: 38px;
+  }
+  .bottomText p {
+    width: 90%;
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 425px) {
+  .membership_works_section {
+    padding: 0px 0px;
+  }
+  .addedMargin h2 {
+    font-size: 28px;
+  }
+  .addedMargin p {
+    font-size: 13px;
+  }
+  .topSection {
+    gap: 20px;
+    margin-bottom: 30px;
+  }
+  .bottomText h2 {
+    font-size: 32px;
+  }
+  .bottomText p {
+    font-size: 14px;
+  }
+  .bannerSection {
+    height: 300px;
+  }
+}
+
+@media (max-width: 375px) {
+  .membership_works_section {
+    padding: 0px 0px;
+  }
+  .addedMargin h2 {
+    font-size: 26px;
+  }
+  .addedMargin p {
+    font-size: 12.5px;
+  }
+  .bottomText h2 {
+    font-size: 30px;
+  }
+  .bottomText p {
+    font-size: 13.5px;
+  }
+}

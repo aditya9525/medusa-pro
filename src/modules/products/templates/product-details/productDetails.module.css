@@ -1,0 +1,168 @@
+.container {
+  padding: 30px 60px;
+  background: #fff;
+  margin-top: 60px;
+}
+
+.created {
+  position: absolute;
+  top: 70px;
+  left: 90px;
+  color: #000000;
+  padding: 6px 12px;
+  font-size: 18px;
+  font-family: "Neue Haas Grotesk Display Pro", sans-serif;
+  font-weight: 450;
+  font-style: 55 Roman;
+  line-height: 160%;
+  letter-spacing: 8%;
+  z-index: 1;
+}
+
+.productImage {
+  position: relative;
+  width: 100%;
+  height: 900px;
+  overflow: hidden;
+  margin-bottom: 120px;
+}
+
+.productImage img {
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+  object-position: center top;
+}
+
+.comingSoon {
+  position: absolute;
+  top: 40%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 75%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 100px;
+}
+
+.comingSoon span {
+  color: #111111;
+  font-family: "Canela Trial", serif;
+  font-weight: 300;
+  font-style: Light;
+  font-size: 162px;
+  line-height: 150%;
+  letter-spacing: 0%;
+  text-align: center;
+  text-transform: capitalize;
+}
+
+/* ========== Responsive Breakpoints ========== */
+
+/* Desktop Medium (<= 1440px) */
+@media screen and (max-width: 1440px) {
+  .container {
+    padding: 10px 40px;
+  }
+
+  .created {
+    top: 70px;
+    left: 80px;
+    font-size: 24px;
+  }
+
+  .productImage {
+    height: 800px;
+    margin-bottom: 100px;
+  }
+
+  .comingSoon span {
+    font-size: 140px;
+  }
+}
+
+/* Tablet (<= 1024px) */
+@media screen and (max-width: 1024px) {
+  .container {
+    padding: 10px 30px;
+    margin-top: 20px;
+  }
+
+  .created {
+    top: 50px;
+    left: 50px;
+    font-size: 17px;
+  }
+
+  .productImage {
+    height: 600px;
+    margin-bottom: 60px;
+  }
+
+  .comingSoon {
+    width: 80%;
+    height: 80px;
+  }
+
+  .comingSoon span {
+    font-size: 100px;
+  }
+}
+
+/* Mobile Large (<= 768px) */
+@media screen and (max-width: 768px) {
+  .container {
+    padding: 0px 20px;
+
+  }
+
+  .created {
+    top: 40px;
+    left: 30px;
+    font-size: 16px;
+  }
+
+  .productImage {
+    height: 450px;
+    margin-bottom: 50px;
+  }
+
+  .comingSoon {
+    justify-content: center;
+    gap: 12px;
+    height: auto;
+    width: 100%;
+  }
+
+  .comingSoon span {
+    font-size: 60px;
+    line-height: 120%;
+  }
+}
+
+/* Small Mobile (<= 480px) */
+@media screen and (max-width: 480px) {
+  .container {
+    padding: 0px 15px;
+  }
+
+  .created {
+    top: 20px;
+    left: 20px;
+    font-size: 16px;
+  }
+
+  .productImage {
+    height: 350px;
+    margin-bottom: 30px;
+  }
+
+  .comingSoon {
+    gap: 10px;
+  }
+
+  .comingSoon span {
+    font-size: 42px;
+  }
+}

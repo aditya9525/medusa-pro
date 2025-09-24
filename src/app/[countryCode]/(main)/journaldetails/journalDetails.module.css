@@ -1,0 +1,820 @@
+/* Original Styles */
+.journal_details_container {
+  padding: 80px 60px;
+}
+.journal_details_content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 90px;
+}
+.journal_details_image {
+  width: 60%;
+  overflow: hidden;
+}
+.journal_details_image_container img {
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+}
+.journal_details_text {
+  width: 40%;
+}
+.journal_details_text_content {
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+  line-height: 1.5;
+}
+.journal_details_text_content h2 {
+  font-family: "Canela Trial", sans-serif;
+  font-weight: 400;
+  font-style: 45 Light;
+  font-size: 62px;
+  line-height: 150%;
+  letter-spacing: 8%;
+  color: #1c1c1c;
+}
+.journal_details_text_content p {
+  font-family: "Neue Haas Grotesk Display Pro", sans-serif;
+  font-weight: 400;
+  font-style: 45 Light;
+  font-size: 18px;
+  line-height: 150%;
+  letter-spacing: 8%;
+  color: #1c1c1c;
+}
+.journey_path_image_container img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+.journey_path_text {
+  display: flex;
+  flex-direction: column;
+  justify-items: center;
+  line-height: 1.5;
+  align-items: center;
+  margin-bottom: 40px;
+}
+.journey_path_text p {
+  font-family: "Canela Trial", sans-serif;
+  font-weight: 300;
+  font-style: Light;
+  font-size: 32px;
+  text-align: center;
+  text-transform: capitalize;
+  color: #1c1c1c;
+}
+.journey_path_text h2 {
+  font-family: "Canela Trial", sans-serif;
+  font-weight: 300;
+  font-style: Light;
+  font-size: 62px;
+  text-align: center;
+  text-transform: capitalize;
+  color: #1c1c1c;
+}
+
+.Journals_card_section_heading h2 {
+  color: var(--C1, #1c1c1c);
+  font-family: "Canela Trial";
+  font-size: 40px;
+  font-weight: 300;
+  text-transform: capitalize;
+  margin-bottom: 47px;
+  padding: 0 60px;
+}
+.Journals_card_section_container {
+  margin-top: 80px;
+}
+.Journals_card_section {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 27px;
+  padding: 0px 60px 160px 60px;
+  row-gap: 140px;
+}
+.Journals_card_section_content_img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.Journals_card_section_content_text p {
+  color: #1c1c1c;
+  font-family: "Neue Haas Grotesk Display Pro";
+  font-size: 18px;
+  font-weight: 400;
+  text-transform: capitalize;
+  margin-top: 30px;
+}
+.Journals_card_section_content_text h2 {
+  color: #1c1c1c;
+  font-family: "Canela Trial";
+  font-size: 30px;
+  font-weight: 300;
+  text-transform: capitalize;
+  margin-bottom: 20px;
+  margin-top: 28px;
+}
+.Journals_card_section_content_text h5 {
+  color: #1c1c1c;
+  font-family: "Neue Haas Grotesk Display Pro";
+  font-size: 16px;
+  font-weight: 300;
+  letter-spacing: 1.44px;
+  margin-bottom: 32px;
+}
+.Journals_card_section_content_text a {
+  color: var(--C1, #1c1c1c);
+  text-align: center;
+  font-family: "Neue Haas Grotesk Display Pro";
+  font-size: 17px;
+  font-weight: 400;
+  letter-spacing: 1.44px;
+  text-transform: uppercase;
+  text-decoration: none;
+  border-bottom: 1px solid #3a4f41;
+  padding-bottom: 8px;
+}
+
+/* ---------- Enhanced Responsive Breakpoints ---------- */
+
+/* Extra Large Desktop: 1920px and below */
+@media (max-width: 1920px) {
+  .journal_details_container {
+    padding: 75px 55px;
+  }
+  .journal_details_content {
+    gap: 85px;
+  }
+  .journal_details_text_content {
+    gap: 50px;
+  }
+  .journal_details_text_content h2 {
+    font-size: 60px;
+  }
+  .journal_details_text_content p {
+    font-size: 17px;
+  }
+  .journey_path_text p {
+    font-size: 31px;
+  }
+  .journey_path_text h2 {
+    font-size: 60px;
+  }
+  .journey_path_text {
+    margin-bottom: 38px;
+  }
+  .Journals_card_section_heading h2 {
+    font-size: 39px;
+    padding: 0 55px;
+    margin-bottom: 45px;
+  }
+  .Journals_card_section_container {
+    margin-top: 75px;
+  }
+  .Journals_card_section {
+    padding: 0px 55px 150px 55px;
+    gap: 26px;
+    row-gap: 135px;
+  }
+  .Journals_card_section_content_text h2 {
+    font-size: 29px;
+    margin-top: 27px;
+    margin-bottom: 19px;
+  }
+  .Journals_card_section_content_text p {
+    font-size: 17px;
+    margin-top: 29px;
+  }
+  .Journals_card_section_content_text h5 {
+    font-size: 15px;
+    margin-bottom: 31px;
+  }
+  .Journals_card_section_content_text a {
+    font-size: 16px;
+    padding-bottom: 7px;
+  }
+}
+
+/* Large Desktop Plus: 1600px and below */
+@media (max-width: 1600px) {
+  .journal_details_container {
+    padding: 55px 55px;
+  }
+  .journal_details_content {
+    gap: 80px;
+  }
+  .journal_details_text_content {
+    gap: 20px;
+  }
+  .journal_details_text_content h2 {
+    font-size: 55px;
+  }
+  .journal_details_text_content p {
+    font-size: 17px;
+  }
+  .journey_path_text p {
+    font-size: 28px;
+  }
+  .journey_path_text h2 {
+    font-size: 55px;
+  }
+  .journey_path_text {
+    margin-bottom: 38px;
+  }
+  .Journals_card_section_heading h2 {
+    font-size: 39px;
+    padding: 0 55px;
+    margin-bottom: 45px;
+  }
+  .Journals_card_section_container {
+    margin-top: 55px;
+  }
+  .Journals_card_section {
+    padding: 0px 55px 150px 55px;
+    gap: 26px;
+    row-gap: 135px;
+  }
+  .Journals_card_section_content_text h2 {
+    font-size: 29px;
+    margin-top: 27px;
+    margin-bottom: 19px;
+  }
+  .Journals_card_section_content_text p {
+    font-size: 17px;
+    margin-top: 29px;
+  }
+  .Journals_card_section_content_text h5 {
+    font-size: 15px;
+    margin-bottom: 31px;
+  }
+  .Journals_card_section_content_text a {
+    font-size: 16px;
+    padding-bottom: 7px;
+  }
+}
+
+/* Large Desktop: 1440px and below */
+@media (max-width: 1440px) {
+  .journal_details_container {
+    padding: 50px 50px;
+  }
+  .journal_details_content {
+    gap: 75px;
+  }
+  .journal_details_text_content {
+    gap: 20px;
+  }
+  .journal_details_text_content h2 {
+    font-size: 55px;
+  }
+  .journal_details_text_content p {
+    font-size: 18px;
+  }
+  .journey_path_text p {
+    font-size: 30px;
+  }
+  .journey_path_text h2 {
+    font-size: 58px;
+  }
+  .journey_path_text {
+    margin-bottom: 35px;
+  }
+  .Journals_card_section_heading h2 {
+    font-size: 38px;
+    padding: 0 50px;
+    margin-bottom: 42px;
+  }
+  .Journals_card_section_container {
+    margin-top: 50px;
+  }
+  .Journals_card_section {
+    padding: 0px 50px 140px 50px;
+    gap: 24px;
+    row-gap: 120px;
+  }
+  .Journals_card_section_content_text h2 {
+    font-size: 28px;
+    margin-top: 26px;
+    margin-bottom: 18px;
+  }
+  .Journals_card_section_content_text p {
+    font-size: 17px;
+    margin-top: 28px;
+  }
+  .Journals_card_section_content_text h5 {
+    font-size: 15px;
+    margin-bottom: 30px;
+  }
+  .Journals_card_section_content_text a {
+    font-size: 16px;
+    padding-bottom: 7px;
+  }
+}
+
+/* Medium Desktop Plus: 1366px and below */
+@media (max-width: 1366px) {
+  .journal_details_container {
+    padding: 50px 48px;
+  }
+  .journal_details_content {
+    gap: 72px;
+  }
+  .journal_details_text_content {
+    gap: 14px;
+  }
+  .journal_details_text_content h2 {
+    font-size: 50px;
+  }
+  .journal_details_text_content p {
+    font-size: 18px;
+  }
+  .journey_path_text p {
+    font-size: 28px;
+  }
+  .journey_path_text h2 {
+    font-size: 50px;
+  }
+  .journey_path_text {
+    margin-bottom: 34px;
+  }
+  .Journals_card_section_heading h2 {
+    font-size: 37px;
+    padding: 0 48px;
+    margin-bottom: 41px;
+  }
+  .Journals_card_section_container {
+    margin-top: 50px;
+  }
+  .Journals_card_section {
+    padding: 0px 48px 135px 48px;
+    gap: 23px;
+    row-gap: 115px;
+  }
+  .Journals_card_section_content_text h2 {
+    font-size: 27px;
+    margin-top: 25px;
+    margin-bottom: 17px;
+  }
+  .Journals_card_section_content_text p {
+    font-size: 16px;
+    margin-top: 27px;
+  }
+  .Journals_card_section_content_text h5 {
+    font-size: 15px;
+    margin-bottom: 29px;
+  }
+  .Journals_card_section_content_text a {
+    font-size: 15px;
+    padding-bottom: 7px;
+  }
+}
+
+/* Medium Desktop: 1280px and below */
+@media (max-width: 1280px) {
+  .journal_details_container {
+    padding: 45px 45px;
+  }
+  .journal_details_content {
+    gap: 70px;
+  }
+  .journal_details_text_content {
+    gap: 10px;
+  }
+  .journal_details_text_content h2 {
+    font-size: 40px;
+  }
+  .journal_details_text_content p {
+    font-size: 18px;
+  }
+  .journey_path_text p {
+    font-size: 24px;
+  }
+  .journey_path_text h2 {
+    font-size: 40px;
+  }
+  .journey_path_text {
+    margin-bottom: 32px;
+  }
+  .Journals_card_section_heading h2 {
+    font-size: 36px;
+    padding: 0 45px;
+    margin-bottom: 40px;
+  }
+  .Journals_card_section_container {
+    margin-top: 45px;
+  }
+  .Journals_card_section {
+    padding: 0px 45px 120px 45px;
+    gap: 22px;
+    row-gap: 110px;
+  }
+  .Journals_card_section_content_text h2 {
+    font-size: 27px;
+    margin-top: 24px;
+    margin-bottom: 17px;
+  }
+  .Journals_card_section_content_text p {
+    font-size: 16px;
+    margin-top: 26px;
+  }
+  .Journals_card_section_content_text h5 {
+    font-size: 15px;
+    margin-bottom: 28px;
+  }
+  .Journals_card_section_content_text a {
+    font-size: 15px;
+    padding-bottom: 7px;
+  }
+}
+
+/* Small Desktop: 1200px and below */
+@media (max-width: 1200px) {
+  .journal_details_container {
+    padding: 40px 40px;
+  }
+  .journal_details_content {
+    gap: 65px;
+  }
+  .journal_details_text_content {
+    gap: 10px;
+  }
+  .journal_details_text_content h2 {
+    font-size: 40px;
+  }
+  .journal_details_text_content p {
+    font-size: 17px;
+  }
+  .journey_path_text p {
+    font-size: 24px;
+  }
+  .journey_path_text h2 {
+    font-size: 40px;
+  }
+  .journey_path_text {
+    margin-bottom: 26px;
+  }
+  .Journals_card_section_heading h2 {
+    font-size: 35px;
+    padding: 0 42px;
+    margin-bottom: 39px;
+  }
+  .Journals_card_section_container {
+    margin-top: 40px;
+  }
+  .Journals_card_section {
+    padding: 0px 42px 115px 42px;
+    gap: 21px;
+    row-gap: 105px;
+  }
+  .Journals_card_section_content_text h2 {
+    font-size: 26px;
+    margin-top: 23px;
+    margin-bottom: 16px;
+  }
+  .Journals_card_section_content_text p {
+    font-size: 16px;
+    margin-top: 25px;
+  }
+  .Journals_card_section_content_text h5 {
+    font-size: 14px;
+    margin-bottom: 27px;
+  }
+  .Journals_card_section_content_text a {
+    font-size: 15px;
+    padding-bottom: 6px;
+  }
+}
+
+/* Tablet/Small Desktop: 1024px and below */
+@media (max-width: 1024px) {
+  .journal_details_container {
+    padding: 40px 40px;
+  }
+  .journal_details_content {
+    flex-direction: column;
+    gap: 40px;
+  }
+  .revered {
+    flex-direction: column-reverse;
+  }
+  .journal_details_image {
+    width: 100%;
+    overflow: hidden;
+  }
+  .journal_details_text {
+    width: 100%;
+  }
+  .journal_details_text_content {
+    gap: 20px;
+  }
+  .journal_details_text_content h2 {
+    font-size: 40px;
+  }
+  .journal_details_text_content p {
+    font-size: 16px;
+  }
+  .journey_path_text p {
+    font-size: 24px;
+  }
+  .journey_path_text h2 {
+    font-size: 40px;
+  }
+  .journey_path_text {
+    margin-bottom: 30px;
+  }
+  .Journals_card_section_container {
+    margin-top: 40px;
+  }
+  .Journals_card_section_heading h2 {
+    font-size: 34px;
+    padding: 0 40px;
+    margin-bottom: 37px;
+  }
+  .Journals_card_section {
+    grid-template-columns: 1fr 1fr;
+    padding: 0 40px 105px 40px;
+    row-gap: 100px;
+    column-gap: 20px;
+  }
+  .Journals_card_section_content_text h2 {
+    font-size: 25px;
+    margin-top: 22px;
+    margin-bottom: 15px;
+  }
+  .Journals_card_section_content_text p {
+    font-size: 15px;
+    margin-top: 24px;
+  }
+  .Journals_card_section_content_text h5 {
+    font-size: 14px;
+    margin-bottom: 26px;
+  }
+  .Journals_card_section_content_text a {
+    font-size: 14px;
+    padding-bottom: 6px;
+  }
+}
+
+/* Tablet Medium: 900px and below */
+@media (max-width: 900px) {
+  .journal_details_container {
+    padding: 35px 35px;
+  }
+  .journal_details_content {
+    gap: 35px;
+  }
+  .journal_details_text_content {
+    gap: 16px;
+  }
+  .journal_details_text_content h2 {
+    font-size: 38px;
+  }
+  .journal_details_text_content p {
+    font-size: 15px;
+  }
+  .journey_path_text p {
+    font-size: 24px;
+  }
+  .journey_path_text h2 {
+    font-size: 38px;
+  }
+  .journey_path_text {
+    margin-bottom: 24px;
+  }
+  .journey_path_image_container img {
+    width: 100%;
+    height: 480px;
+    object-fit: cover;
+  }
+  .Journals_card_section_container {
+    margin-top: 35px;
+  }
+  .Journals_card_section_heading h2 {
+    font-size: 32px;
+    padding: 0 35px;
+    margin-bottom: 35px;
+  }
+  .Journals_card_section {
+    padding: 0px 35px 95px 35px;
+    row-gap: 90px;
+    gap: 19px;
+  }
+  .Journals_card_section_content_text h2 {
+    font-size: 24px;
+    margin-top: 21px;
+    margin-bottom: 14px;
+  }
+  .Journals_card_section_content_text p {
+    font-size: 15px;
+    margin-top: 22px;
+  }
+  .Journals_card_section_content_text h5 {
+    font-size: 14px;
+    margin-bottom: 25px;
+  }
+  .Journals_card_section_content_text a {
+    font-size: 14px;
+    padding-bottom: 6px;
+  }
+}
+
+/* Mobile Large: 768px and below */
+@media (max-width: 768px) {
+  .journal_details_container {
+    padding: 20px 30px;
+  }
+  .journal_details_content {
+    gap: 20px;
+  }
+  .journal_details_text_content {
+    gap: 10px;
+  }
+  .journal_details_text_content h2 {
+    font-size: 35px;
+    line-height: 1;
+  }
+  .journal_details_text_content p {
+    font-size: 15px;
+    line-height: 1.5;
+  }
+  .journey_path_image_container img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+  }
+  .journey_path_text p {
+    font-size: 22px;
+  }
+  .journey_path_text h2 {
+    font-size: 35px;
+  }
+  .journey_path_text {
+    margin-bottom: 28px;
+  }
+  .Journals_card_section_container {
+    margin-top: 20px;
+  }
+  .Journals_card_section_heading h2 {
+    font-size: 30px;
+    padding: 0 30px;
+    margin-bottom: 32px;
+  }
+  .Journals_card_section {
+    grid-template-columns: 1fr 1fr;
+    padding: 0px 30px 85px 30px;
+    row-gap: 80px;
+    gap: 18px;
+  }
+  .Journals_card_section_content_text h2 {
+    font-size: 23px;
+    margin-top: 20px;
+    margin-bottom: 13px;
+  }
+  .Journals_card_section_content_text p {
+    font-size: 14px;
+    margin-top: 20px;
+  }
+  .Journals_card_section_content_text h5 {
+    font-size: 13px;
+    margin-bottom: 24px;
+  }
+  .Journals_card_section_content_text a {
+    font-size: 13px;
+    padding-bottom: 5px;
+  }
+}
+
+/* Mobile Medium: 640px and below */
+@media (max-width: 640px) {
+  .journal_details_container {
+    padding: 30px 25px;
+  }
+  .journal_details_content {
+    gap: 30px;
+  }
+  .journal_details_text_content {
+    gap: 5px;
+  }
+  .journal_details_text_content h2 {
+    font-size: 30px;
+    line-height: 1;
+  }
+  .journal_details_text_content p {
+    font-size: 14px;
+    line-height: 1.5;
+  }
+  .journey_path_text p {
+    font-size: 20px;
+  }
+  .journey_path_text h2 {
+    font-size: 30px;
+  }
+  .journey_path_text {
+    margin-bottom: 26px;
+  }
+  .journey_path_image_container img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+  }
+  .Journals_card_section_container {
+    margin-top: 30px;
+  }
+  .Journals_card_section_heading h2 {
+    font-size: 28px;
+    padding: 0 25px;
+    margin-bottom: 30px;
+  }
+  .Journals_card_section {
+    padding: 0px 25px 75px 25px;
+    row-gap: 65px;
+    gap: 16px;
+  }
+  .Journals_card_section_content_text h2 {
+    font-size: 22px;
+    margin-top: 18px;
+    margin-bottom: 12px;
+  }
+  .Journals_card_section_content_text p {
+    font-size: 14px;
+    margin-top: 18px;
+  }
+  .Journals_card_section_content_text h5 {
+    font-size: 13px;
+    margin-bottom: 22px;
+  }
+  .Journals_card_section_content_text a {
+    font-size: 13px;
+    padding-bottom: 5px;
+  }
+}
+
+/* Mobile Small: 480px and below */
+@media (max-width: 480px) {
+  .journal_details_container {
+    padding: 20px 14px;
+  }
+  .journal_details_content {
+    gap: 20px;
+  }
+  .journal_details_text_content {
+    gap: 5px;
+  }
+  .journal_details_text_content h2 {
+    font-size: 26px;
+    line-height: 1.3;
+  }
+  .journal_details_text_content p {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+  .journey_path_text p {
+    font-size: 18x;
+  }
+  .journey_path_text h2 {
+    font-size: 26px;
+  }
+  .journey_path_text {
+    margin-bottom: 24px;
+  }
+  .journey_path_image_container img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+  }
+  .Journals_card_section_container {
+    margin-top: 20px;
+  }
+  .Journals_card_section_heading h2 {
+    font-size: 26px;
+    padding: 0 20px;
+    margin-bottom: 28px;
+  }
+  .Journals_card_section {
+    grid-template-columns: 1fr;
+    padding: 0px 14px 50px 14px;
+    row-gap: 50px;
+    gap: 14px;
+  }
+  .Journals_card_section_content_text h2 {
+    font-size: 21px;
+    margin-top: 16px;
+    margin-bottom: 11px;
+  }
+  .Journals_card_section_content_text p {
+    font-size: 13px;
+    margin-top: 16px;
+  }
+  .Journals_card_section_content_text h5 {
+    font-size: 12px;
+    margin-bottom: 20px;
+  }
+  .Journals_card_section_content_text a {
+    font-size: 12px;
+    padding-bottom: 4px;
+  }
+}

@@ -1,0 +1,74 @@
+.bannerText h2,
+.bannerText h4 {
+  flex: 1;
+}
+
+/* Container for the sustainability tabs */
+.sustainabilityTabContainer {
+  display: flex;
+  justify-content: center;
+  gap: 80px;
+  padding-top: 60px;
+  flex-wrap: wrap;
+}
+
+.tabButton {
+  background: none;
+  border: none;
+  outline: none;
+  padding: 0 8px 8px 8px;
+  cursor: pointer;
+  position: relative;
+  transition: color 0.2s;
+  color: #807c7c;
+
+  font-family: "Canela Trial";
+  font-size: clamp(20px, 2.2vw, 30px);
+  font-weight: 300;
+  text-transform: capitalize;
+}
+
+.tabButton:hover {
+  color: #2b2b2b;
+}
+
+.activeTab {
+  border-bottom: 1px solid #3a4f41;
+  color: #1c1c1c;
+}
+
+/* RESPONSIVENESS */
+
+@media (max-width: 1024px) {
+  .sustainabilityTabContainer {
+    gap: 50px;
+    padding-top: 50px;
+  }
+}
+
+@media (max-width: 768px) {
+  .sustainabilityTabContainer {
+    gap: 10px;
+  }
+
+  .tabButton {
+    font-size: clamp(16px, 4vw, 20px);
+  }
+}
+
+@media (max-width: 480px) {
+  .sustainabilityTabContainer {
+   
+    flex-wrap: nowrap;
+    align-items: center;
+    overflow: scroll;
+    justify-content: start;
+    scrollbar-width: none;
+    padding-left: 20px;
+  }
+
+  .tabButton {
+    font-size: clamp(10px, 5vw, 14px);
+    min-inline-size: max-content;
+  }
+}
